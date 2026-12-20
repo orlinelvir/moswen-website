@@ -1,5 +1,6 @@
 'use client'
 import React, { useState } from 'react'
+import Link from 'next/link'
 import { useRouter } from 'next/navigation'
 import {
   RiArrowRightUpLine,
@@ -90,6 +91,9 @@ const BrokersLanding = () => {
                 <a href="#paquetes" className="theme-btn">
                   Ver precios Grupo Fundador <i><RiArrowRightUpLine size={16} /></i>
                 </a>
+                <Link href="/studio" className="moswen-btn-outline">
+                  Probar Moswen Studio (Demo) <RiArrowRightUpLine size={15} />
+                </Link>
                 <a href="#partner" className="moswen-btn-outline">
                   Gana $150 refiriendo LLCs <RiArrowRightUpLine size={15} />
                 </a>
