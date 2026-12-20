@@ -12,7 +12,7 @@
  * Exposes a POST endpoint at /api/crm.
  */
 
-const LOGO_URL = 'https://www.moswen.app/assets/images/logo/logo-email.png';
+const LOGO_URL = 'https://www.moswen.app/images/logo-email.png';
 const SITE_URL = 'https://www.moswen.app';
 
 const SOCIAL_LINKS = [
@@ -26,8 +26,10 @@ const FIELD_LIMITS = {
   email: 120,
   telefono: 30,
   pais: 30,
-  interes: 60,
+  interes: 80,
   presupuesto: 60,
+  especialidad: 80,
+  idioma: 40,
   detalles: 1000,
   consentimiento: 5,
   fuente: 60,
@@ -47,7 +49,9 @@ const FIELD_LABELS = {
   email: 'Correo electrónico',
   telefono: 'WhatsApp',
   pais: 'País',
-  interes: 'Servicio de interés',
+  interes: 'Servicio o paquete de interés',
+  especialidad: 'Especialidad principal',
+  idioma: 'Idioma del contenido',
   presupuesto: 'Presupuesto estimado',
   detalles: 'Detalles del proyecto',
   fuente: 'Página de origen',
@@ -68,6 +72,10 @@ const SERVICE_TAGS = {
   'Sitio web premium': 'srv:sitio',
   'Anuncios en Meta': 'srv:ads',
   'Agente virtual con IA': 'srv:agente-ia',
+  'Moswen Pro Club ($39/mes)': 'pkg:pro-club',
+  'Brand Upgrade & Lead Engine ($397)': 'pkg:brand-upgrade',
+  'Agencia Growth VIP ($1,000/mes)': 'pkg:growth-vip',
+  'Programa Moswen Partner (Referir clientes LLC)': 'pkg:partner-llc',
 };
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
@@ -270,6 +278,8 @@ async function sendToGhl(webhookUrl, data, phoneE164) {
     tags,
     tags_csv: tags.join(','),
     servicio_interes: data.interes || '',
+    especialidad: data.especialidad || '',
+    idioma: data.idioma || '',
     presupuesto: data.presupuesto || '',
     detalles: data.detalles || '',
     consentimiento: data.consentimiento || '',
