@@ -1,0 +1,127 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+/* bootstrap */
+@import 'bootstrap/dist/css/bootstrap.min.css';
+
+
+/* css */
+@import "@/assets/css/spacing.css";
+@import "@/assets/css/style.css";
+@import "@/assets/css/responsive.css";
+
+/* ---- Moswen additions ---- */
+.moswen-brand-card { text-align: center; padding: 32px 24px; border: 1px solid var(--border-color); border-radius: 16px; }
+.moswen-brand-card h2 { margin-top: 16px; }
+.project-placeholder {
+  display: flex; align-items: center; justify-content: center; aspect-ratio: 4 / 3; width: 100%;
+  background: #111; border: 1px dashed rgba(255, 255, 255, .25); color: #9f9f9f; font-size: 14px; text-align: center; padding: 16px;
+}
+select.form-control { appearance: none; -webkit-appearance: none; background-color: transparent; color: #fff; cursor: pointer; }
+select.form-control option { color: #111; background: #fff; }
+.moswen-consent { display: flex; gap: 10px; align-items: flex-start; font-size: 14px; margin-bottom: 20px; }
+.moswen-consent input { margin-top: 5px; }
+.moswen-consent a, .copyright-text a, .contact-content-part a { color: var(--primary-color); }
+.moswen-honeypot { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.moswen-error { color: var(--primary-color); margin-bottom: 12px; }
+
+/* Fix Bentos template default '$' and '/Hour' pseudo-elements on prices */
+.pricing-item .pricing-header .price:before,
+.pricing-item .pricing-header .price:after { content: none !important; }
+
+/* ---- Moswen /brokers page ---- */
+.moswen-brokers-hero { padding-top: 135px; padding-bottom: 40px; }
+.moswen-pill {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 6px 16px; border-radius: 999px;
+  border: 1px solid rgba(246, 163, 50, .4);
+  background: rgba(246, 163, 50, .1);
+  color: var(--primary-color); font-size: 12px; font-weight: 600; letter-spacing: 1px;
+  margin-bottom: 20px;
+}
+.moswen-brokers-hero h1 { font-size: clamp(32px, 4.4vw, 54px); line-height: 1.15; margin-bottom: 20px; color: #fff; }
+.moswen-brokers-hero .lead-copy { max-width: 780px; margin: 0 auto 28px; font-size: 17px; line-height: 1.7; color: #ccc; }
+.moswen-btn-outline {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 12px 24px; border-radius: 15px;
+  border: 1px solid var(--border-color); color: #fff; background: transparent;
+  font-size: 14px; font-weight: 500; transition: .3s; text-decoration: none;
+}
+.moswen-btn-outline:hover { border-color: var(--primary-color); color: var(--primary-color); }
+
+.moswen-gap-card {
+  height: 100%; padding: 32px 28px; border-radius: 16px;
+  border: 1px solid var(--border-color); background: #121214;
+  transition: border-color .3s ease, transform .3s ease;
+}
+.moswen-gap-card:hover { border-color: rgba(246, 163, 50, .5); transform: translateY(-3px); }
+.moswen-gap-tag { font-size: 11px; font-weight: 600; letter-spacing: 1.2px; color: var(--primary-color); margin-bottom: 10px; display: block; }
+.moswen-gap-card h4 { color: #fff; font-size: 20px; margin-bottom: 12px; }
+.moswen-gap-card p { margin-bottom: 0; font-size: 15px; line-height: 1.65; }
+
+.moswen-broker-card {
+  height: 100%; display: flex; flex-direction: column;
+  padding: 12px; border-radius: 18px;
+  border: 1px solid var(--border-color); background: #0d0d0f;
+}
+.moswen-broker-card.is-featured {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 1px rgba(246, 163, 50, .25), 0 18px 40px rgba(246, 163, 50, .08);
+}
+.moswen-broker-card-head {
+  padding: 24px 22px; border-radius: 14px;
+  border: 1px solid var(--border-color); background: #141417;
+}
+.moswen-broker-card.is-featured .moswen-broker-card-head {
+  border-color: rgba(246, 163, 50, .35);
+  background: linear-gradient(180deg, rgba(246, 163, 50, .09) 0%, #141417 100%);
+}
+.moswen-plan-badge {
+  display: inline-block; font-size: 11px; font-weight: 600; letter-spacing: .8px;
+  color: var(--primary-color); margin-bottom: 10px;
+}
+.moswen-broker-card-head h3 { color: #fff; font-size: 22px; margin-bottom: 10px; }
+.moswen-regular-price { font-size: 14px; color: #7e7e86; text-decoration: line-through; margin-bottom: 2px; }
+.moswen-price-row { display: flex; align-items: baseline; gap: 8px; margin-bottom: 8px; }
+.moswen-price-amount { font-size: 40px; font-weight: 600; color: var(--primary-color); line-height: 1.1; }
+.moswen-price-period { font-size: 15px; color: #bbb; }
+.moswen-price-subline { font-size: 13px; color: #a7a7b0; line-height: 1.5; margin-bottom: 0; }
+
+.moswen-broker-card-body {
+  padding: 24px 20px 18px; display: flex; flex-direction: column; flex: 1;
+}
+.moswen-broker-card-body ul { list-style: none; padding: 0; margin: 0 0 24px; flex: 1; }
+.moswen-broker-card-body li {
+  display: flex; align-items: flex-start; gap: 10px;
+  font-size: 14px; line-height: 1.6; color: #d0d0d6; margin-bottom: 12px;
+}
+.moswen-broker-card-body li svg { flex-shrink: 0; margin-top: 4px; color: var(--primary-color); }
+
+.moswen-partner-box {
+  padding: 40px 36px; border-radius: 20px;
+  border: 1px solid rgba(246, 163, 50, .35);
+  background: linear-gradient(135deg, rgba(246, 163, 50, .09) 0%, #121214 55%);
+}
+.moswen-partner-stat {
+  padding: 20px; border-radius: 14px;
+  border: 1px solid var(--border-color); background: rgba(0, 0, 0, .45); height: 100%;
+}
+.moswen-partner-stat strong { display: block; font-size: 28px; color: var(--primary-color); line-height: 1.2; margin-bottom: 6px; }
+.moswen-partner-stat span { font-size: 13px; color: #ccc; line-height: 1.5; display: block; }
+
+.moswen-faq-item {
+  border: 1px solid var(--border-color); border-radius: 14px; background: #121214;
+  margin-bottom: 12px; overflow: hidden;
+}
+.moswen-faq-btn {
+  width: 100%; background: transparent; color: #fff; text-align: left;
+  padding: 20px 24px; font-size: 16px; font-weight: 500;
+  display: flex; align-items: center; justify-content: space-between; gap: 16px; cursor: pointer;
+}
+.moswen-faq-btn svg { flex-shrink: 0; color: var(--primary-color); transition: transform .25s ease; }
+.moswen-faq-item.is-open .moswen-faq-btn svg { transform: rotate(180deg); }
+.moswen-faq-answer { padding: 0 24px 20px; font-size: 15px; line-height: 1.7; color: #b7b7c0; margin: 0; }
+
+@media (max-width: 767px) {
+  .moswen-brokers-hero { padding-top: 110px; }
+  .moswen-partner-box { padding: 28px 20px; }
+}
