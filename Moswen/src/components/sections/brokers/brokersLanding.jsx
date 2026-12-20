@@ -161,14 +161,32 @@ const BrokersLanding = () => {
                           ))}
                         </ul>
                         {plan.checkoutUrl ? (
-                          <a
-                            href={plan.checkoutUrl}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="theme-btn w-100"
-                          >
-                            {plan.ctaLabel} <i><RiArrowRightUpLine size={16} /></i>
-                          </a>
+                          <div>
+                            <a
+                              href={plan.checkoutUrl}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="theme-btn w-100"
+                            >
+                              {plan.ctaLabel} <i><RiArrowRightUpLine size={16} /></i>
+                            </a>
+                            <button
+                              type="button"
+                              onClick={() => handleSelectPackage(plan.interes)}
+                              style={{
+                                width: '100%',
+                                background: 'transparent',
+                                border: 'none',
+                                color: '#9f9f9f',
+                                fontSize: 13,
+                                marginTop: 10,
+                                cursor: 'pointer',
+                                textDecoration: 'underline',
+                              }}
+                            >
+                              ¿Tienes dudas? Reserva una consulta primero
+                            </button>
+                          </div>
                         ) : (
                           <button
                             type="button"

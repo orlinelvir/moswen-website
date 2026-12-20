@@ -145,9 +145,9 @@ export const brokersData = {
       period: "/mes",
       subline: "Precio congelado de por vida para los primeros 25 brokers",
       featured: false,
-      ctaLabel: "Reservar mi cupo Fundador",
+      ctaLabel: "Activar Pro Club — $39/mes",
       interes: "Moswen Pro Club ($39/mes)",
-      checkoutUrl: "", // Pega aquí tu enlace de suscripción de GoHighLevel / PayPal Business
+      checkoutUrl: "https://link.fastpaydirect.com/payment-link/6b285b69a17ab0498e057d9b",
       features: [
         "25+ diseños editables al mes en Español e Inglés (Taxes, LLCs, Crédito y Seguros)",
         "4 guiones ganadores de Reels y TikToks cada mes",
@@ -165,9 +165,9 @@ export const brokersData = {
       period: "pago único",
       subline: "Entrega productizada en 7 días hábiles · Incluye 1 mes gratis de Pro Club",
       featured: true,
-      ctaLabel: "Quiero mi Brand Upgrade",
+      ctaLabel: "Comprar Brand Upgrade — $397",
       interes: "Brand Upgrade & Lead Engine ($397)",
-      checkoutUrl: "", // Pega aquí tu enlace de pago único de GoHighLevel / PayPal Business
+      checkoutUrl: "https://link.fastpaydirect.com/payment-link/6b285b482904a980b888a1d6",
       features: [
         "Identidad visual real: Logo, paleta, tarjeta digital y perfiles IG/FB/WhatsApp",
         "Upgrade humano de tu web IA en GoHighLevel a Landing de Autoridad que convierte",
@@ -185,9 +185,9 @@ export const brokersData = {
       period: "/mes",
       subline: "Gestión mensual Done-For-You · La pauta en Meta se paga aparte",
       featured: false,
-      ctaLabel: "Aplicar al cupo VIP",
+      ctaLabel: "Activar Growth VIP — $1,000/mes",
       interes: "Agencia Growth VIP ($1,000/mes)",
-      checkoutUrl: "", // Pega aquí tu enlace mensual VIP de GoHighLevel / PayPal Business
+      checkoutUrl: "https://link.fastpaydirect.com/payment-link/6b285b13a17ab0498e057d97",
       features: [
         "Edición profesional de 6 a 8 Reels mensuales con nuestros guiones",
         "12 piezas gráficas mensuales de autoridad (Español e Inglés)",
